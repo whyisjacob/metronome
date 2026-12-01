@@ -200,7 +200,9 @@ private struct SongCard: View {
 
             Menu {
                 Button { onEdit() } label: { Label("Edit", systemImage: "slider.horizontal.3") }
-                ShareLink(item: ExportedSong(song: song), preview: SharePreview(song.name)) {
+                ShareLink(item: ExportedSong(song: song),
+                          message: Text(AppLinks.shareMessage(songName: song.name)),
+                          preview: SharePreview(song.name)) {
                     Label("Share", systemImage: "square.and.arrow.up")
                 }
                 Button { onDuplicate() } label: { Label("Duplicate", systemImage: "plus.square.on.square") }

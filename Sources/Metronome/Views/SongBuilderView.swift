@@ -54,7 +54,9 @@ struct SongBuilderView: View {
                     Button("Done") { dismiss() }.fontWeight(.semibold)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    ShareLink(item: ExportedSong(song: song), preview: SharePreview(song.name)) {
+                    ShareLink(item: ExportedSong(song: song),
+                          message: Text(AppLinks.shareMessage(songName: song.name)),
+                          preview: SharePreview(song.name)) {
                         Image(systemName: "square.and.arrow.up")
                     }
                     .disabled(song.sections.isEmpty)

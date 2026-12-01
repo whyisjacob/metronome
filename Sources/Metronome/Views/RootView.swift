@@ -1,4 +1,5 @@
 import SwiftUI
+import StoreKit
 
 /// App root: a two-tab shell over ONE metronome. The Metronome tab is the single transport/display for
 /// both the single-tempo click AND song playback — starting a song drives this same screen (there is no
@@ -14,6 +15,9 @@ struct RootView: View {
     /// 0 = Metronome, 1 = Songs. A binding so playing a song can reveal the Metronome tab automatically.
     @State private var selectedTab = 0
     @State private var importFailed = false
+    /// When the current playback started; used to ask for a rating after a few real practice sessions.
+    @State private var playbackStartedAt: Date?
+    @Environment(\.requestReview) private var requestReview
 
     init() {
         // One shared RecentsStore + SoundSettingsStore, and ONE shared MetronomeViewModel that drives both
@@ -43,6 +47,17 @@ struct RootView: View {
         // Any `playSong` (from the library, the builder, or the Settings launcher) bumps this nonce; reveal
         // the Metronome tab so the user sees the song playing on the one shared screen.
         .onChange(of: metronome.songLaunchNonce) { _, _ in selectedTab = 0 }
+        // Ask for an App Store rating after a few real practice sessions (UI only; never touches timing).
+        .onChange(of: metronome.isPlaying) { _, playing in
+            if playing {
+                playbackStartedAt = Date()
+            } else if let started = playbackStartedAt {
+                playbackStartedAt = nil
+                if ReviewPromptPolicy().recordSession(duration: Date().timeIntervalSince(started)) {
+                    requestReview()
+                }
+            }
+        }
         // Open-in: a `.maelzelsong` opened from Files or AirDrop is imported into the library, and we jump
         // to the Songs tab so the user sees it land.
         .onOpenURL { url in
