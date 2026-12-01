@@ -27,7 +27,7 @@ settings:
     # Marketing version shown in App Store / TestFlight. Build number
     # (CURRENT_PROJECT_VERSION) is overridden per CI run — see the
     # testflight.yml workflow (BUILD_NUMBER=github.run_number).
-    MARKETING_VERSION: "1.0"
+    MARKETING_VERSION: "1.0.1"
     CURRENT_PROJECT_VERSION: "1"
     # Placeholder Apple Team ID. No provisioning profiles are fabricated here;
     # signing is left to the Mac/CI (CI builds for the simulator, which is unsigned).
