@@ -1,0 +1,12 @@
+REC_START 1796092154.2938979
+TOUR voice-set 1796092377.160
+TOUR sub-subdivision-sixteenth 1796092381.401
+TOUR take-sixteenths 1796092399.344
+TOUR sub-subdivision-triplet 1796092427.586
+TOUR take-triplets 1796092448.365
+TOUR sub-subdivision-quarter 1796092467.641
+TOUR meter-78 1796092469.346
+TOUR take-seven-eight 1796092478.323
+TOUR gap-on 1796092502.339
+TOUR take-gap 1796092514.858
+TOUR end 1796092531.540

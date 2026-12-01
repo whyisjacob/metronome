@@ -1,0 +1,390 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Metronome.xcodeproj -scheme MetronomeUITests -destination id=3C77BD39-D906-4EE7-A765-141CEFD8EFDF -derivedDataPath dd test-without-building "-only-testing:MetronomeUITests/MarketingTourTests/testTeachingShort01"
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:3C77BD39-D906-4EE7-A765-141CEFD8EFDF, OS:26.2, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:3C77BD39-D906-4EE7-A765-141CEFD8EFDF, OS:26.2, name:iPhone 17 Pro }
+2026-12-01 02:31:22.319194+0000 MetronomeUITests-Runner[6501:24447] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-01 02:31:31.856.
+Test Suite 'MetronomeUITests.xctest' started at 2026-12-01 02:31:31.858.
+Test Suite 'MarketingTourTests' started at 2026-12-01 02:31:31.858.
+Test Case '-[MetronomeUITests.MarketingTourTests testTeachingShort01]' started.
+    t =     0.00s Start Test at 2026-12-01 02:31:31.861
+    t =     0.34s Set Up
+    t =     0.35s Open app.metronome.mobile
+    t =     0.36s     Launch app.metronome.mobile
+2026-12-01 02:31:34.883 xcodebuild[4307:17994] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-01 02:31:34.883 xcodebuild[4307:17994] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    30.78s         Setting up automation session
+    t =    35.78s         Wait for app.metronome.mobile to idle
+    t =    39.79s Waiting 30.0s for "Maelzel" StaticText to exist
+    t =    40.87s     Checking `Expect predicate `existsNoRetry == 1` for object "Maelzel" StaticText`
+    t =    40.87s         Checking existence of `"Maelzel" StaticText`
+    t =    42.39s Find the "Settings" Button
+    t =    42.61s Swipe down ScrollView (First Match)
+    t =    42.61s     Wait for app.metronome.mobile to idle
+    t =    42.62s     Find the ScrollView (First Match)
+    t =    42.75s     Check for interrupting elements affecting ScrollView
+    t =    43.00s     Synthesize event
+    t =    43.78s     Wait for app.metronome.mobile to idle
+    t =    44.28s Waiting 5.0s for "Settings" Button to exist
+    t =    45.29s     Checking `Expect predicate `existsNoRetry == 1` for object "Settings" Button`
+    t =    45.29s         Checking existence of `"Settings" Button`
+    t =    45.45s Find the "Settings" Button
+    t =    46.05s Tap "slider.horizontal.3" Button
+    t =    46.05s     Wait for app.metronome.mobile to idle
+    t =    46.05s     Find the "slider.horizontal.3" Button
+    t =    46.21s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =    46.46s     Synthesize event
+    t =    46.79s     Wait for app.metronome.mobile to idle
+    t =    52.50s Waiting 10.0s for "Settings" NavigationBar to exist
+    t =    53.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Settings" NavigationBar`
+    t =    53.59s         Checking existence of `"Settings" NavigationBar`
+    t =    53.78s Find the "Visuals" Button
+    t =    53.94s Find the "Visuals" Button
+    t =    54.12s Tap "Visuals" Button
+    t =    54.12s     Wait for app.metronome.mobile to idle
+    t =    54.12s     Find the "Visuals" Button
+    t =    54.29s     Check for interrupting elements affecting "Visuals" Button
+    t =    54.50s     Synthesize event
+    t =    54.82s     Wait for app.metronome.mobile to idle
+    t =    54.84s Waiting 5.0s for "visual-style-ball" Button to exist
+    t =    55.92s     Checking `Expect predicate `existsNoRetry == 1` for object "visual-style-ball" Button`
+    t =    55.92s         Checking existence of `"visual-style-ball" Button`
+    t =    56.06s Find the "visual-style-ball" Button
+    t =    56.22s Tap "visual-style-ball" Button
+    t =    56.22s     Wait for app.metronome.mobile to idle
+    t =    56.23s     Find the "visual-style-ball" Button
+    t =    56.35s     Check for interrupting elements affecting "visual-style-ball" Button
+    t =    56.43s     Synthesize event
+    t =    56.75s     Wait for app.metronome.mobile to idle
+    t =    56.76s Waiting 5.0s for "Done" Button to exist
+    t =    57.82s     Checking `Expect predicate `existsNoRetry == 1` for object "Done" Button`
+    t =    57.82s         Checking existence of `"Done" Button`
+    t =    57.93s Tap "Done" Button
+    t =    57.93s     Wait for app.metronome.mobile to idle
+    t =    57.93s     Find the "Done" Button
+    t =    58.04s     Check for interrupting elements affecting "Done" Button
+    t =    58.14s     Synthesize event
+    t =    58.45s     Wait for app.metronome.mobile to idle
+    t =    60.03s Find the "Voice" Button
+    t =    61.10s     Find the "Voice" Button (retry 1)
+    t =    62.22s     Find the "Voice" Button (retry 2)
+    t =    62.35s Press Target Application 'app.metronome.mobile'[0.04, 0.80] for 0.1 seconds, then drag to Target Application 'app.metronome.mobile'[0.04, 0.45] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    62.35s     Wait for app.metronome.mobile to idle
+    t =    62.36s     Find the Target Application 'app.metronome.mobile'
+    t =    62.41s     Check for interrupting elements affecting "Maelzel" Application
+    t =    62.57s     Synthesize event
+    t =    62.58s         Find the Target Application 'app.metronome.mobile'
+    t =    62.75s         Find the Target Application 'app.metronome.mobile'
+    t =    62.97s         Find the Target Application 'app.metronome.mobile'
+    t =    63.44s         Find the Target Application 'app.metronome.mobile'
+    t =    63.67s         Find the Target Application 'app.metronome.mobile'
+    t =    65.26s     Wait for app.metronome.mobile to idle
+    t =    66.83s Find the "Voice" Button
+    t =    68.64s     Find the "Voice" Button (retry 1)
+    t =    70.03s     Find the "Voice" Button (retry 2)
+    t =    70.91s Press Target Application 'app.metronome.mobile'[0.04, 0.80] for 0.1 seconds, then drag to Target Application 'app.metronome.mobile'[0.04, 0.45] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    70.91s     Wait for app.metronome.mobile to idle
+    t =    70.92s     Find the Target Application 'app.metronome.mobile'
+    t =    71.31s     Check for interrupting elements affecting "Maelzel" Application
+    t =    71.80s     Synthesize event
+    t =    71.84s         Find the Target Application 'app.metronome.mobile'
+    t =    72.24s         Find the Target Application 'app.metronome.mobile'
+    t =    72.89s         Find the Target Application 'app.metronome.mobile'
+    t =    73.54s         Find the Target Application 'app.metronome.mobile'
+    t =    74.11s         Find the Target Application 'app.metronome.mobile'
+    t =    76.13s     Wait for app.metronome.mobile to idle
+    t =    76.48s Find the "Voice" Button
+    t =    78.76s Find the "Voice" Button
+    t =    81.15s Tap "Voice" Button
+    t =    81.15s     Wait for app.metronome.mobile to idle
+    t =    81.16s     Find the "Voice" Button
+    t =    82.72s     Check for interrupting elements affecting "Voice" Button
+    t =    84.12s     Synthesize event
+    t =    85.22s     Wait for app.metronome.mobile to idle
+TOUR voice-set 1796092377.160
+    t =    85.31s Find the "subdivision-sixteenth" Button
+    t =    87.26s Find the "subdivision-sixteenth" Button
+    t =    87.83s Tap "subdivision-sixteenth" Button
+    t =    87.83s     Wait for app.metronome.mobile to idle
+    t =    87.84s     Find the "subdivision-sixteenth" Button
+    t =    88.26s     Check for interrupting elements affecting "subdivision-sixteenth" Button
+    t =    88.95s     Synthesize event
+    t =    89.54s     Wait for app.metronome.mobile to idle
+TOUR sub-subdivision-sixteenth 1796092381.401
+    t =    89.54s Find the "Settings" Button
+    t =    90.13s Swipe down ScrollView (First Match)
+    t =    90.13s     Wait for app.metronome.mobile to idle
+    t =    90.14s     Find the ScrollView (First Match)
+    t =    90.44s     Check for interrupting elements affecting ScrollView
+    t =    90.98s     Synthesize event
+    t =    92.11s     Wait for app.metronome.mobile to idle
+    t =    94.22s Swipe down ScrollView (First Match)
+    t =    94.22s     Wait for app.metronome.mobile to idle
+    t =    94.24s     Find the ScrollView (First Match)
+    t =    94.47s     Check for interrupting elements affecting ScrollView
+    t =    94.85s     Synthesize event
+    t =    95.77s     Wait for app.metronome.mobile to idle
+    t =    96.67s Swipe down ScrollView (First Match)
+    t =    96.67s     Wait for app.metronome.mobile to idle
+    t =    96.68s     Find the ScrollView (First Match)
+    t =    97.03s     Check for interrupting elements affecting ScrollView
+    t =    97.49s     Synthesize event
+    t =    98.16s     Wait for app.metronome.mobile to idle
+    t =    99.05s Swipe down ScrollView (First Match)
+    t =    99.05s     Wait for app.metronome.mobile to idle
+    t =    99.06s     Find the ScrollView (First Match)
+    t =    99.31s     Check for interrupting elements affecting ScrollView
+    t =    99.59s     Synthesize event
+    t =   100.15s     Wait for app.metronome.mobile to idle
+    t =   102.06s Tap "Start" Button
+    t =   102.06s     Wait for app.metronome.mobile to idle
+    t =   102.08s     Find the "Start" Button
+    t =   102.25s     Check for interrupting elements affecting "Start" Button
+    t =   102.36s     Synthesize event
+    t =   102.68s     Wait for app.metronome.mobile to idle
+TOUR take-sixteenths 1796092399.344
+    t =   116.50s Find the "subdivision-triplet" Button
+    t =   118.59s     Find the "subdivision-triplet" Button (retry 1)
+    t =   120.17s     Find the "subdivision-triplet" Button (retry 2)
+    t =   120.88s Press Target Application 'app.metronome.mobile'[0.04, 0.80] for 0.1 seconds, then drag to Target Application 'app.metronome.mobile'[0.04, 0.45] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   120.88s     Wait for app.metronome.mobile to idle
+    t =   120.89s     Find the Target Application 'app.metronome.mobile'
+    t =   121.53s     Check for interrupting elements affecting "Maelzel" Application
+    t =   122.12s     Synthesize event
+    t =   122.15s         Find the Target Application 'app.metronome.mobile'
+    t =   125.30s         Find the Target Application 'app.metronome.mobile'
+    t =   126.50s         Find the Target Application 'app.metronome.mobile'
+    t =   127.46s         Find the Target Application 'app.metronome.mobile'
+    t =   127.83s         Find the Target Application 'app.metronome.mobile'
+    t =   129.38s     Wait for app.metronome.mobile to idle
+    t =   130.99s Find the "subdivision-triplet" Button
+    t =   133.26s Find the "subdivision-triplet" Button
+    t =   134.51s Tap "subdivision-triplet" Button
+    t =   134.51s     Wait for app.metronome.mobile to idle
+    t =   134.55s     Find the "subdivision-triplet" Button
+    t =   135.04s     Check for interrupting elements affecting "subdivision-triplet" Button
+    t =   135.27s     Synthesize event
+    t =   135.70s     Wait for app.metronome.mobile to idle
+TOUR sub-subdivision-triplet 1796092427.586
+    t =   135.73s Find the "Settings" Button
+    t =   136.32s Swipe down ScrollView (First Match)
+    t =   136.32s     Wait for app.metronome.mobile to idle
+    t =   136.32s     Find the ScrollView (First Match)
+    t =   137.98s     Check for interrupting elements affecting ScrollView
+    t =   138.75s     Synthesize event
+    t =   140.30s     Wait for app.metronome.mobile to idle
+    t =   141.19s Swipe down ScrollView (First Match)
+    t =   141.19s     Wait for app.metronome.mobile to idle
+    t =   141.23s     Find the ScrollView (First Match)
+    t =   143.35s     Check for interrupting elements affecting ScrollView
+    t =   144.95s     Synthesize event
+    t =   146.12s     Wait for app.metronome.mobile to idle
+    t =   147.00s Swipe down ScrollView (First Match)
+    t =   147.00s     Wait for app.metronome.mobile to idle
+    t =   147.01s     Find the ScrollView (First Match)
+    t =   148.88s     Check for interrupting elements affecting ScrollView
+    t =   149.16s     Synthesize event
+    t =   150.16s     Wait for app.metronome.mobile to idle
+    t =   151.13s Swipe down ScrollView (First Match)
+    t =   151.13s     Wait for app.metronome.mobile to idle
+    t =   151.16s     Find the ScrollView (First Match)
+    t =   153.06s     Check for interrupting elements affecting ScrollView
+    t =   153.43s     Synthesize event
+    t =   154.62s     Wait for app.metronome.mobile to idle
+TOUR take-triplets 1796092448.365
+    t =   164.52s Find the "subdivision-quarter" Button
+    t =   166.11s     Find the "subdivision-quarter" Button (retry 1)
+    t =   167.27s     Find the "subdivision-quarter" Button (retry 2)
+    t =   167.42s Press Target Application 'app.metronome.mobile'[0.04, 0.80] for 0.1 seconds, then drag to Target Application 'app.metronome.mobile'[0.04, 0.45] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   167.42s     Wait for app.metronome.mobile to idle
+    t =   167.42s     Find the Target Application 'app.metronome.mobile'
+    t =   167.65s     Check for interrupting elements affecting "Maelzel" Application
+    t =   168.30s     Synthesize event
+    t =   168.31s         Find the Target Application 'app.metronome.mobile'
+    t =   168.89s         Find the Target Application 'app.metronome.mobile'
+    t =   169.42s         Find the Target Application 'app.metronome.mobile'
+    t =   169.77s         Find the Target Application 'app.metronome.mobile'
+    t =   169.94s         Find the Target Application 'app.metronome.mobile'
+    t =   170.99s     Wait for app.metronome.mobile to idle
+    t =   172.59s Find the "subdivision-quarter" Button
+    t =   174.57s Find the "subdivision-quarter" Button
+    t =   174.95s Tap "subdivision-quarter" Button
+    t =   174.95s     Wait for app.metronome.mobile to idle
+    t =   174.98s     Find the "subdivision-quarter" Button
+    t =   175.21s     Check for interrupting elements affecting "subdivision-quarter" Button
+    t =   175.37s     Synthesize event
+    t =   175.74s     Wait for app.metronome.mobile to idle
+TOUR sub-subdivision-quarter 1796092467.641
+    t =   175.80s Find the PickerWheel (Element at index 0)
+    t =   175.94s Find the "4" PickerWheel
+    t =   176.05s Set value of "4" PickerWheel to 7
+    t =   176.05s     Wait for app.metronome.mobile to idle
+    t =   176.05s     Find the "4" PickerWheel
+    t =   176.12s     Check for interrupting elements affecting "4" PickerWheel
+    t =   176.20s     Synthesize event
+    t =   176.53s     Wait for app.metronome.mobile to idle
+    t =   177.20s Find the PickerWheel (Element at index 1)
+    t =   177.28s Set value of "4" PickerWheel to 8
+    t =   177.28s     Wait for app.metronome.mobile to idle
+    t =   177.29s     Find the "4" PickerWheel
+    t =   177.38s     Check for interrupting elements affecting "4" PickerWheel
+    t =   177.45s     Synthesize event
+    t =   177.47s     Wait for app.metronome.mobile to idle
+TOUR meter-78 1796092469.346
+    t =   177.49s Find the "Settings" Button
+    t =   177.65s Swipe down ScrollView (First Match)
+    t =   177.65s     Wait for app.metronome.mobile to idle
+    t =   177.65s     Find the ScrollView (First Match)
+    t =   177.69s     Check for interrupting elements affecting ScrollView
+    t =   177.78s     Synthesize event
+    t =   178.27s     Wait for app.metronome.mobile to idle
+    t =   179.09s Swipe down ScrollView (First Match)
+    t =   179.09s     Wait for app.metronome.mobile to idle
+    t =   179.13s     Find the ScrollView (First Match)
+    t =   179.41s     Check for interrupting elements affecting ScrollView
+    t =   179.75s     Synthesize event
+    t =   180.57s     Wait for app.metronome.mobile to idle
+    t =   181.50s Swipe down ScrollView (First Match)
+    t =   181.50s     Wait for app.metronome.mobile to idle
+    t =   181.51s     Find the ScrollView (First Match)
+    t =   181.70s     Check for interrupting elements affecting ScrollView
+    t =   181.86s     Synthesize event
+    t =   182.41s     Wait for app.metronome.mobile to idle
+    t =   183.31s Swipe down ScrollView (First Match)
+    t =   183.31s     Wait for app.metronome.mobile to idle
+    t =   183.32s     Find the ScrollView (First Match)
+    t =   183.47s     Check for interrupting elements affecting ScrollView
+    t =   183.72s     Synthesize event
+    t =   184.56s     Wait for app.metronome.mobile to idle
+TOUR take-seven-eight 1796092478.323
+    t =   195.47s Checking existence of `"Stop" Button`
+    t =   195.76s Tap "Stop" Button
+    t =   195.76s     Wait for app.metronome.mobile to idle
+    t =   195.78s     Find the "Stop" Button
+    t =   195.94s     Check for interrupting elements affecting "Stop" Button
+    t =   196.13s     Synthesize event
+    t =   196.49s     Wait for app.metronome.mobile to idle
+    t =   196.51s Find the "4" PickerWheel
+    t =   197.08s Find the "7" PickerWheel
+    t =   197.22s Set value of "7" PickerWheel to 4
+    t =   197.23s     Wait for app.metronome.mobile to idle
+    t =   197.23s     Find the "7" PickerWheel
+    t =   197.36s     Check for interrupting elements affecting "7" PickerWheel
+    t =   201.07s     Synthesize event
+    t =   201.38s     Wait for app.metronome.mobile to idle
+    t =   201.86s Find the PickerWheel (Element at index 1)
+    t =   201.96s Set value of "8" PickerWheel to 4
+    t =   201.96s     Wait for app.metronome.mobile to idle
+    t =   201.96s     Find the "8" PickerWheel
+    t =   202.02s     Check for interrupting elements affecting "8" PickerWheel
+    t =   202.11s     Synthesize event
+    t =   202.12s     Wait for app.metronome.mobile to idle
+    t =   202.16s Find the "Settings" Button
+    t =   202.30s Swipe down ScrollView (First Match)
+    t =   202.30s     Wait for app.metronome.mobile to idle
+    t =   202.31s     Find the ScrollView (First Match)
+    t =   202.37s     Check for interrupting elements affecting ScrollView
+    t =   202.45s     Synthesize event
+    t =   202.97s     Wait for app.metronome.mobile to idle
+    t =   203.46s Waiting 5.0s for "Settings" Button to exist
+    t =   204.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Settings" Button`
+    t =   204.54s         Checking existence of `"Settings" Button`
+    t =   204.66s Find the "Settings" Button
+    t =   204.80s Tap "slider.horizontal.3" Button
+    t =   204.80s     Wait for app.metronome.mobile to idle
+    t =   204.81s     Find the "slider.horizontal.3" Button
+    t =   204.91s     Check for interrupting elements affecting "slider.horizontal.3" Button
+    t =   205.01s     Synthesize event
+    t =   205.34s     Wait for app.metronome.mobile to idle
+    t =   205.67s Waiting 10.0s for "Settings" NavigationBar to exist
+    t =   206.70s     Checking `Expect predicate `existsNoRetry == 1` for object "Settings" NavigationBar`
+    t =   206.71s         Checking existence of `"Settings" NavigationBar`
+    t =   206.95s Find the "Gap trainer" Button
+    t =   207.24s Find the "Gap trainer" Button
+    t =   207.46s Tap "Gap trainer" Button
+    t =   207.46s     Wait for app.metronome.mobile to idle
+    t =   207.46s     Find the "Gap trainer" Button
+    t =   207.58s     Check for interrupting elements affecting "Gap trainer" Button
+    t =   207.70s     Synthesize event
+    t =   208.02s     Wait for app.metronome.mobile to idle
+    t =   208.84s Checking existence of `"Silence beats to practise internal time" Switch`
+    t =   209.02s Find the "Silence beats to practise internal time" Switch
+    t =   209.23s Find the "Silence beats to practise internal time" Switch
+    t =   209.41s Find the "Silence beats to practise internal time" Switch
+    t =   209.60s Tap "Silence beats to practise internal time" Switch
+    t =   209.60s     Wait for app.metronome.mobile to idle
+    t =   209.61s     Find the "Silence beats to practise internal time" Switch
+    t =   209.74s     Check for interrupting elements affecting "Silence beats to practise internal time" Switch
+    t =   210.15s     Synthesize event
+    t =   210.48s     Wait for app.metronome.mobile to idle
+TOUR gap-on 1796092502.339
+    t =   210.48s Waiting 5.0s for "Done" Button to exist
+    t =   211.51s     Checking `Expect predicate `existsNoRetry == 1` for object "Done" Button`
+    t =   211.52s         Checking existence of `"Done" Button`
+    t =   211.88s Tap "Done" Button
+    t =   211.88s     Wait for app.metronome.mobile to idle
+    t =   211.90s     Find the "Done" Button
+    t =   212.18s     Check for interrupting elements affecting "Done" Button
+    t =   212.33s     Synthesize event
+    t =   212.66s     Wait for app.metronome.mobile to idle
+    t =   214.24s Find the "Settings" Button
+    t =   214.34s Swipe down ScrollView (First Match)
+    t =   214.34s     Wait for app.metronome.mobile to idle
+    t =   214.35s     Find the ScrollView (First Match)
+    t =   214.40s     Check for interrupting elements affecting ScrollView
+    t =   214.50s     Synthesize event
+    t =   215.00s     Wait for app.metronome.mobile to idle
+    t =   215.48s Swipe down ScrollView (First Match)
+    t =   215.48s     Wait for app.metronome.mobile to idle
+    t =   215.50s     Find the ScrollView (First Match)
+    t =   215.88s     Check for interrupting elements affecting ScrollView
+    t =   216.04s     Synthesize event
+    t =   216.61s     Wait for app.metronome.mobile to idle
+    t =   217.52s Swipe down ScrollView (First Match)
+    t =   217.52s     Wait for app.metronome.mobile to idle
+    t =   217.54s     Find the ScrollView (First Match)
+    t =   217.69s     Check for interrupting elements affecting ScrollView
+    t =   217.82s     Synthesize event
+    t =   218.37s     Wait for app.metronome.mobile to idle
+    t =   219.28s Swipe down ScrollView (First Match)
+    t =   219.28s     Wait for app.metronome.mobile to idle
+    t =   219.28s     Find the ScrollView (First Match)
+    t =   219.43s     Check for interrupting elements affecting ScrollView
+    t =   219.71s     Synthesize event
+    t =   220.27s     Wait for app.metronome.mobile to idle
+    t =   222.17s Tap "Start" Button
+    t =   222.17s     Wait for app.metronome.mobile to idle
+    t =   222.18s     Find the "Start" Button
+    t =   222.45s     Check for interrupting elements affecting "Start" Button
+    t =   222.62s     Synthesize event
+    t =   222.96s     Wait for app.metronome.mobile to idle
+TOUR take-gap 1796092514.858
+    t =   239.01s Checking existence of `"Stop" Button`
+    t =   239.13s Tap "Stop" Button
+    t =   239.13s     Wait for app.metronome.mobile to idle
+    t =   239.14s     Find the "Stop" Button
+    t =   239.23s     Check for interrupting elements affecting "Stop" Button
+    t =   239.35s     Synthesize event
+    t =   239.67s     Wait for app.metronome.mobile to idle
+TOUR end 1796092531.540
+    t =   240.71s Tear Down
+Test Case '-[MetronomeUITests.MarketingTourTests testTeachingShort01]' passed (241.246 seconds).
+Test Suite 'MarketingTourTests' passed at 2026-12-01 02:35:33.107.
+	 Executed 1 test, with 0 failures (0 unexpected) in 241.246 (241.249) seconds
+Test Suite 'MetronomeUITests.xctest' passed at 2026-12-01 02:35:33.109.
+	 Executed 1 test, with 0 failures (0 unexpected) in 241.246 (241.251) seconds
+Test Suite 'Selected tests' passed at 2026-12-01 02:35:33.110.
+	 Executed 1 test, with 0 failures (0 unexpected) in 241.246 (241.254) seconds
+2026-12-01 02:35:35.714 xcodebuild[4307:17994] [MT] IDETestOperationsObserverDebug: 333.668 elapsed -- Testing started completed.
+2026-12-01 02:35:35.714 xcodebuild[4307:17994] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-01 02:35:35.714 xcodebuild[4307:17994] [MT] IDETestOperationsObserverDebug: 333.668 sec, +333.668 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/metronome/metronome/dd/Logs/Test/Test-MetronomeUITests-2026.12.01_02-29-51-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
