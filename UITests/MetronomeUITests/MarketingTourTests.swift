@@ -213,4 +213,92 @@ final class MarketingTourTests: XCTestCase {
         mark("end")
         hold(1.0)
     }
+    /// Takes for teaching short #1 ("Stop counting in your head"): sixteenths, triplets, 7/8, gap trainer.
+    /// The voice counts throughout; each take starts with the Ball fully visible (swipe down 3x after scrolling).
+    func testTeachingShort01() throws {
+        continueAfterFailure = true
+        app = XCUIApplication()
+        app.launch()
+        _ = app.staticTexts["Maelzel"].waitForExistence(timeout: 30)
+        hold(1.0)
+        if openSettings() {
+            let visuals = app.buttons["Visuals"]
+            var t = 0
+            while !visuals.isHittable && t < 4 { app.swipeUp(); t += 1 }
+            if visuals.isHittable { visuals.tap() }
+            let ball = app.buttons["visual-style-ball"]
+            if ball.waitForExistence(timeout: 5) { t = 0; while !ball.isHittable && t < 3 { app.swipeUp(); t += 1 }; ball.tap() }
+            closeSettings()
+        }
+        let voice = app.buttons["Voice"]
+        var d = 0
+        while !voice.isHittable && d < 8 { scrollMain(); d += 1 }
+        if voice.isHittable { voice.tap(); mark("voice-set") }
+
+        func pickSub(_ id: String) {
+            let b = app.buttons[id]
+            var k = 0; while !b.isHittable && k < 6 { scrollMain(); k += 1 }
+            if b.isHittable { b.tap(); mark("sub-\(id)") } else { mark("missing-\(id)") }
+        }
+        func showBall() {
+            scrollTop()
+            for _ in 0..<3 { app.scrollViews.firstMatch.swipeDown(); hold(0.4) }
+            hold(1.0)
+        }
+
+        // Take A: sixteenths, counted "1 e and a".
+        pickSub("subdivision-sixteenth")
+        showBall()
+        app.buttons["Start"].tap()
+        hold(1.5)
+        mark("take-sixteenths")
+        hold(9.0)
+
+        // Take B: triplets, counted "1 trip let".
+        pickSub("subdivision-triplet")
+        showBall()
+        mark("take-triplets")
+        hold(8.0)
+
+        // Take C: 7/8, quarter subdivision, counted 1-7.
+        pickSub("subdivision-quarter")
+        let num = app.pickerWheels.element(boundBy: 0)
+        d = 0; while !num.isHittable && d < 5 { scrollMain(); d += 1 }
+        if num.isHittable {
+            num.adjust(toPickerWheelValue: "7"); hold(0.6)
+            let den = app.pickerWheels.element(boundBy: 1)
+            if den.isHittable { den.adjust(toPickerWheelValue: "8") }
+            mark("meter-78")
+        } else { mark("meter-missing") }
+        showBall()
+        mark("take-seven-eight")
+        hold(9.0)
+        if app.buttons["Stop"].exists { app.buttons["Stop"].tap() }
+
+        // Back to 4/4 quarters, then the gap trainer.
+        d = 0; while !num.isHittable && d < 5 { scrollMain(); d += 1 }
+        if num.isHittable {
+            num.adjust(toPickerWheelValue: "4"); hold(0.4)
+            let den = app.pickerWheels.element(boundBy: 1)
+            if den.isHittable { den.adjust(toPickerWheelValue: "4") }
+        }
+        if openSettings() {
+            let header = app.buttons["Gap trainer"]
+            var t = 0
+            while !header.isHittable && t < 6 { app.scrollViews.firstMatch.swipeUp(); t += 1 }
+            if header.isHittable { header.tap() }
+            hold(0.8)
+            let enable = app.switches["Silence beats to practise internal time"]
+            t = 0; while enable.exists && !enable.isHittable && t < 3 { app.scrollViews.firstMatch.swipeUp(); t += 1 }
+            if enable.isHittable, (enable.value as? String) != "1" { enable.tap(); mark("gap-on") }
+            closeSettings()
+        }
+        showBall()
+        app.buttons["Start"].tap()
+        mark("take-gap")
+        hold(16.0)
+        if app.buttons["Stop"].exists { app.buttons["Stop"].tap() }
+        mark("end")
+        hold(1.0)
+    }
 }
